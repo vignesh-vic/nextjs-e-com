@@ -1,0 +1,30 @@
+.pagination {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    justify-content: center;
+}
+
+.page-item {
+    margin: 0 5px;
+}
+
+.page-link {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    color: #ff6a00;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.page-item.active .page-link {
+    background-color: #ff6a00;
+    color: white;
+    border-color: #ddd;
+}
+
+.page-item.disabled .page-link {
+    color: #ccc;
+    cursor: not-allowed;
+}

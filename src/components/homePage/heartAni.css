@@ -1,0 +1,40 @@
+.heart-icon {
+  width: 60px; /* Reduced width */
+  height: 60px;
+  display: flex;
+  background: url("/heart.png");
+  background-position: left;
+  background-size: cover; 
+    cursor: pointer;
+}
+
+.heart-bg {
+  border-radius: 50%;
+  height: 30px;
+  width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heart-icon.liked {
+  animation: heart-burst 0.7s steps(28) forwards;
+}
+
+@keyframes heart-burst {
+  to {
+    background-position: right;
+  }
+}
+
+
+/* Hide scrollbar for WebKit browsers (Chrome, Safari) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none; /* For IE and Edge */
+}
